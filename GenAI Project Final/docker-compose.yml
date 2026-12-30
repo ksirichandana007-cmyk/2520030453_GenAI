@@ -1,0 +1,15 @@
+services:
+  mongo:
+    image: mongo:7
+    ports: ["127.0.0.1:27017:27017"]
+    volumes: [mongo:/data/db]
+  api:
+    profiles: [full]
+    build: ./backend
+    ports: ["127.0.0.1:8000:8000"]
+    env_file: .env
+    environment:
+      MONGO_URL: mongodb://mongo:27017
+      OLLAMA_URL: http://host.docker.internal:11434
+    depends_on: [mongo]
+volumes: {mongo: {}}

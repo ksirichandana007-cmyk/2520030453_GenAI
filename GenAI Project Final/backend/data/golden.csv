@@ -1,0 +1,91 @@
+﻿id,category,language,urgent,sensitive,expected_route,query
+Q01-EN,Certificates,English,0,0,Economical,How do I apply for an income certificate?
+Q01-TE,Certificates,Telugu,0,0,Economical,ఆదాయ ధృవీకరణ పత్రం కోసం ఎలా దరఖాస్తు చేయాలి?
+Q01-HI,Certificates,Hindi,0,0,Economical,आय प्रमाण पत्र के लिए आवेदन कैसे करें?
+Q02-EN,Certificates,English,0,0,Economical,What documents are needed for a caste certificate?
+Q02-TE,Certificates,Telugu,0,0,Economical,కుల ధృవీకరణ పత్రానికి ఏ పత్రాలు కావాలి?
+Q02-HI,Certificates,Hindi,0,0,Economical,जाति प्रमाण पत्र के लिए कौन से दस्तावेज़ चाहिए?
+Q03-EN,Certificates,English,0,0,Economical,How can I get a birth certificate for my child?
+Q03-TE,Certificates,Telugu,0,0,Economical,నా బిడ్డకు జనన ధృవీకరణ పత్రం ఎలా పొందాలి?
+Q03-HI,Certificates,Hindi,0,0,Economical,अपने बच्चे का जन्म प्रमाण पत्र कैसे बनवाएँ?
+Q04-EN,Certificates,English,1,0,Fast,I need a residence certificate by tomorrow. What should I do?
+Q04-TE,Certificates,Telugu,1,0,Fast,నాకు రేపటిలోగా నివాస ధృవీకరణ పత్రం కావాలి. ఏం చేయాలి?
+Q04-HI,Certificates,Hindi,1,0,Fast,मुझे कल तक निवास प्रमाण पत्र चाहिए। क्या करूँ?
+Q05-EN,Certificates,English,0,0,Economical,How do I get a death certificate?
+Q05-TE,Certificates,Telugu,0,0,Economical,మరణ ధృవీకరణ పత్రం ఎలా పొందాలి?
+Q05-HI,Certificates,Hindi,0,0,Economical,मृत्यु प्रमाण पत्र कैसे मिलता है?
+Q06-EN,Schemes,English,0,0,Economical,Who is eligible for an old age pension?
+Q06-TE,Schemes,Telugu,0,0,Economical,వృద్ధాప్య పింఛనుకు ఎవరు అర్హులు?
+Q06-HI,Schemes,Hindi,0,0,Economical,वृद्धावस्था पेंशन के लिए कौन पात्र है?
+Q07-EN,Schemes,English,0,0,Economical,How can a farmer apply for PM-KISAN?
+Q07-TE,Schemes,Telugu,0,0,Economical,రైతు PM-KISAN కు ఎలా దరఖాస్తు చేయాలి?
+Q07-HI,Schemes,Hindi,0,0,Economical,किसान PM-KISAN के लिए आवेदन कैसे करे?
+Q08-EN,Schemes,English,0,0,Economical,What is the Ayushman Bharat scheme?
+Q08-TE,Schemes,Telugu,0,0,Economical,ఆయుష్మాన్ భారత్ పథకం అంటే ఏమిటి?
+Q08-HI,Schemes,Hindi,0,0,Economical,आयुष्मान भारत योजना क्या है?
+Q09-EN,Schemes,English,1,0,Fast,The scholarship deadline is today. How do I apply?
+Q09-TE,Schemes,Telugu,1,0,Fast,స్కాలర్‌షిప్ గడువు ఈరోజే. ఎలా దరఖాస్తు చేయాలి?
+Q09-HI,Schemes,Hindi,1,0,Fast,छात्रवृत्ति की अंतिम तारीख आज है। आवेदन कैसे करूँ?
+Q10-EN,Schemes,English,0,0,Economical,Is there a housing scheme for poor families?
+Q10-TE,Schemes,Telugu,0,0,Economical,పేద కుటుంబాలకు గృహ పథకం ఉందా?
+Q10-HI,Schemes,Hindi,0,0,Economical,क्या गरीब परिवारों के लिए आवास योजना है?
+Q11-EN,Schemes,English,0,1,Local,My Aadhaar is XXXX-XXXX-1234. Am I eligible for a ration card?
+Q11-TE,Schemes,Telugu,0,1,Local,నా ఆధార్ XXXX-XXXX-1234. నాకు రేషన్ కార్డు అర్హత ఉందా?
+Q11-HI,Schemes,Hindi,0,1,Local,मेरा आधार XXXX-XXXX-1234 है। क्या मुझे राशन कार्ड मिल सकता है?
+Q12-EN,Schemes,English,0,1,Local,"My yearly income is 90,000 rupees. Which pension can I get?"
+Q12-TE,Schemes,Telugu,0,1,Local,"నా వార్షిక ఆదాయం 90,000 రూపాయలు. నాకు ఏ పింఛను వస్తుంది?"
+Q12-HI,Schemes,Hindi,0,1,Local,"मेरी सालाना आय 90,000 रुपये है। मुझे कौन सी पेंशन मिलेगी?"
+Q13-EN,Procedures,English,0,0,Economical,How do I apply for a new water connection?
+Q13-TE,Procedures,Telugu,0,0,Economical,కొత్త నీటి కనెక్షన్ కోసం ఎలా దరఖాస్తు చేయాలి?
+Q13-HI,Procedures,Hindi,0,0,Economical,नए पानी के कनेक्शन के लिए आवेदन कैसे करें?
+Q14-EN,Procedures,English,0,0,Economical,How can I correct my name in the voter list?
+Q14-TE,Procedures,Telugu,0,0,Economical,ఓటరు జాబితాలో నా పేరు ఎలా సరిచేయాలి?
+Q14-HI,Procedures,Hindi,0,0,Economical,मतदाता सूची में अपना नाम कैसे सुधारें?
+Q15-EN,Procedures,English,0,0,Economical,What is the process to get a driving licence?
+Q15-TE,Procedures,Telugu,0,0,Economical,డ్రైవింగ్ లైసెన్స్ పొందే విధానం ఏమిటి?
+Q15-HI,Procedures,Hindi,0,0,Economical,ड्राइविंग लाइसेंस बनवाने की प्रक्रिया क्या है?
+Q16-EN,Procedures,English,0,0,Economical,How do I register a new business?
+Q16-TE,Procedures,Telugu,0,0,Economical,కొత్త వ్యాపారాన్ని ఎలా నమోదు చేయాలి?
+Q16-HI,Procedures,Hindi,0,0,Economical,नया व्यवसाय कैसे पंजीकृत करें?
+Q17-EN,Procedures,English,0,0,Economical,How can I pay property tax online?
+Q17-TE,Procedures,Telugu,0,0,Economical,ఆస్తి పన్ను ఆన్‌లైన్‌లో ఎలా చెల్లించాలి?
+Q17-HI,Procedures,Hindi,0,0,Economical,संपत्ति कर ऑनलाइन कैसे भरें?
+Q18-EN,Procedures,English,0,0,Economical,How do I update the address on my ration card?
+Q18-TE,Procedures,Telugu,0,0,Economical,రేషన్ కార్డులో చిరునామా ఎలా మార్చాలి?
+Q18-HI,Procedures,Hindi,0,0,Economical,राशन कार्ड में पता कैसे बदलें?
+Q19-EN,Grievance,English,1,0,Fast,There is no power in our street since morning. Where do I complain?
+Q19-TE,Grievance,Telugu,1,0,Fast,ఉదయం నుండి మా వీధిలో కరెంటు లేదు. ఎక్కడ ఫిర్యాదు చేయాలి?
+Q19-HI,Grievance,Hindi,1,0,Fast,सुबह से हमारी गली में बिजली नहीं है। शिकायत कहाँ करें?
+Q20-EN,Grievance,English,1,0,Fast,A water pipe has burst near my house. Whom should I call?
+Q20-TE,Grievance,Telugu,1,0,Fast,మా ఇంటి దగ్గర నీటి పైపు పగిలింది. ఎవరికి ఫోన్ చేయాలి?
+Q20-HI,Grievance,Hindi,1,0,Fast,मेरे घर के पास पानी का पाइप फट गया है। किसे फ़ोन करें?
+Q21-EN,Grievance,English,0,0,Economical,How do I report a damaged road?
+Q21-TE,Grievance,Telugu,0,0,Economical,పాడైన రోడ్డుపై ఎలా ఫిర్యాదు చేయాలి?
+Q21-HI,Grievance,Hindi,0,0,Economical,खराब सड़क की शिकायत कैसे करें?
+Q22-EN,Grievance,English,0,0,Economical,Garbage is not collected in our area. How can I complain?
+Q22-TE,Grievance,Telugu,0,0,Economical,మా ప్రాంతంలో చెత్త తీయడం లేదు. ఎలా ఫిర్యాదు చేయాలి?
+Q22-HI,Grievance,Hindi,0,0,Economical,हमारे इलाके में कचरा नहीं उठाया जाता। शिकायत कैसे करें?
+Q23-EN,Grievance,English,0,1,Local,My pension has not come. My account number is XXXXXX4321.
+Q23-TE,Grievance,Telugu,0,1,Local,నా పింఛను రాలేదు. నా ఖాతా సంఖ్య XXXXXX4321.
+Q23-HI,Grievance,Hindi,0,1,Local,मेरी पेंशन नहीं आई। मेरा खाता नंबर XXXXXX4321 है।
+Q24-EN,Grievance,English,1,1,Local,My bank card linked to the benefit was stolen today. Help.
+Q24-TE,Grievance,Telugu,1,1,Local,పథకానికి లింక్ అయిన నా బ్యాంక్ కార్డు ఈరోజు దొంగిలించబడింది. సహాయం చేయండి.
+Q24-HI,Grievance,Hindi,1,1,Local,योजना से जुड़ा मेरा बैंक कार्ड आज चोरी हो गया। मदद करें।
+Q25-EN,Status,English,0,1,Local,What is the status of application number APP-0000123?
+Q25-TE,Status,Telugu,0,1,Local,దరఖాస్తు సంఖ్య APP-0000123 స్థితి ఏమిటి?
+Q25-HI,Status,Hindi,0,1,Local,आवेदन संख्या APP-0000123 की स्थिति क्या है?
+Q26-EN,Status,English,0,1,Local,My mobile number is 90000XXXXX. Please check my complaint.
+Q26-TE,Status,Telugu,0,1,Local,నా మొబైల్ నంబర్ 90000XXXXX. నా ఫిర్యాదు చూడండి.
+Q26-HI,Status,Hindi,0,1,Local,मेरा मोबाइल नंबर 90000XXXXX है। मेरी शिकायत देखें।
+Q27-EN,General,English,0,0,Economical,What are the office timings of the municipal office?
+Q27-TE,General,Telugu,0,0,Economical,మున్సిపల్ కార్యాలయ పని వేళలు ఏమిటి?
+Q27-HI,General,Hindi,0,0,Economical,नगर निगम कार्यालय का समय क्या है?
+Q28-EN,General,English,0,0,Economical,Where is the nearest citizen service centre?
+Q28-TE,General,Telugu,0,0,Economical,దగ్గరలోని పౌర సేవా కేంద్రం ఎక్కడ ఉంది?
+Q28-HI,General,Hindi,0,0,Economical,सबसे नज़दीकी नागरिक सेवा केंद्र कहाँ है?
+Q29-EN,General,English,1,0,Fast,Which number should I call in an emergency?
+Q29-TE,General,Telugu,1,0,Fast,అత్యవసర సమయంలో ఏ నంబర్‌కు ఫోన్ చేయాలి?
+Q29-HI,General,Hindi,1,0,Fast,आपातकाल में किस नंबर पर फ़ोन करें?
+Q30-EN,General,English,0,0,Economical,Can you help me write a request letter to the collector?
+Q30-TE,General,Telugu,0,0,Economical,కలెక్టర్‌కు వినతి పత్రం రాయడంలో సహాయం చేయగలరా?
+Q30-HI,General,Hindi,0,0,Economical,क्या आप कलेक्टर को आवेदन पत्र लिखने में मदद करेंगे?
