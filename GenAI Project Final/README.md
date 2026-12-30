@@ -90,9 +90,6 @@ Optional: run API and MongoDB in Docker instead of step 5: `docker compose --pro
 | CO5 | Evidence-checked router (rule-based, not learned) | `router.py`, `evaluate.py` |
 | CO6 | FastAPI, React, privacy layer, kill switch, Docker, CI | whole app |
 
-## Not included
-Vector embeddings/Chroma, tool calling, LLM-as-judge, fine-tuning and a learned router, streaming, user profiles,
-Langfuse tracing, Trivy scans, Terraform/AWS, MCP.
 
 ## Limits
 - PII detection uses patterns and keywords; it can miss names or addresses. Use Private mode when unsure.
